@@ -1,0 +1,29 @@
+{
+  "proteine_disponibile": [
+    {
+      "id": 1,
+      "nume": "Apolipoproteina E",
+      "secventa": "LRVRLASHLRKLRKRLLRDADDLQKRLAVY"
+    },
+    {
+      "id": 2,
+      "nume": "Hemoglobina Beta (HBB - Fragment)",
+      "secventa": "MVHLTPEEKSAVTALWGKVNVDEVGGEALG"
+    },
+    {
+      "id": 3,
+      "nume": "SARS-CoV-2 RBD (Fragment Mixt)",
+      "secventa": "NITNLCPFGEVFNATRFASVYAWNRKRISN"
+    },
+    {
+      "id": 4,
+      "nume": "Glucagon",
+      "secventa": "HSQGTFTSDYSKYLDSRRAQDFVQWLMNTK"
+    },
+    {
+      "id": 5,
+      "nume": "Ubiquitina",
+      "secventa": "MQIFVKTLTGKTITLEVEPSDTIENVKAKI"
+    }
+  ]
+}
